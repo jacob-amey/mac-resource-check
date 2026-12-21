@@ -6,17 +6,11 @@ A local macOS resource scanner that turns process statistics into a sorted, inte
 
 ![Dashboard layout with CPU, memory, and power leaders](assets/dashboard-overview.svg)
 
-_Interface overview using illustrative sample data. The [interactive demo](docs/index.html) uses synthetic data and does not scan your computer. Download the repository and open that file in a browser, or view it through GitHub Pages._
+[Explore the interactive demo](https://jacob-amey.github.io/mac-resource-check/) with synthetic data. The demo does not scan your computer.
 
 ## Get started
 
-Download the user ZIP from this repository's Releases, unzip it, and double-click **Mac Resource Check.command**. A roughly 12-second scan opens the dashboard in your default browser. Reports are saved in **Reports** beside the launcher.
-
-You can also download or clone the repository and run its included launcher:
-
-```bash
-bash "Mac Resource Check.command"
-```
+On macOS 12 or later, choose **Code → Download ZIP**, extract it and open Terminal in the extracted folder. Run `bash "Mac Resource Check.command"`. The scan takes about 12 seconds and saves a local dashboard in **Reports** beside the launcher. Keep real scan reports private.
 
 Double-click **Live Monitor.command** to repeat scans every 30 seconds. Press **Control-C in Terminal** to stop collection. Closing the browser or pausing page updates does not stop the scanner.
 
